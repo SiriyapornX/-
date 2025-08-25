@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>เมนูอาหาร</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff8f0;
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #cc3300;
+    }
+
+    .menu-container {
+      display: flex; /* ใช้ Flexbox */
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap; /* เผื่อหน้าจอเล็ก */
+      margin-top: 30px;
+    }
+
+    .menu-item {
+      width: 250px;
+      transition: transform 0.3s ease;
+    }
+
+    .menu-item img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .menu-item:hover img {
+      transform: scale(1.05); /* ขยายเมื่อ hover */
+    }
+
+    .menu-name {
+      margin-top: 10px;
+      font-weight: bold;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>เมนูอาหาร</h1>
+
+  <div class="menu-container">
+    <div class="menu-item">
+      <img src="https://www.taokaecafe.com/asp-bin/pic_taokae/sh17904610.jpg" alt="ส้มตำ">
+      <div class="menu-name">ส้มตำ</div>
+    </div>
+    <div class="menu-item">
+      <img src="https://img.wongnai.com/p/1920x0/2024/12/22/c13d4b2443c44fa68fbd834188f47a31.jpg" alt="ข้าวขาหมู">
+      <div class="menu-name">ข้าวขาหมู</div>
+    </div>
+    <div class="menu-item">
+      <img src="https://cheewajit.com/app/uploads/2021/04/image-130-edited.png" alt="ก๋วยเตี๋ยว">
+      <div class="menu-name">ก๋วยเตี๋ยว</div>
+    </div>
+  </div>
+
+</body>
+</html>
